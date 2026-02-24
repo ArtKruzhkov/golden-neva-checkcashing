@@ -4,10 +4,6 @@ A responsive AI-assisted landing page for a financial services company based in 
 
 **[Live Demo](https://artkruzhkov-golden-neva-checkcashing.static.hf.space/index.html)**
 
-## 🌐 Live Demo
-
-👉 https://artkruzhkov-golden-neva-checkcashing.static.hf.space/index.html
-
 ---
 
 ## 📌 About The Project
